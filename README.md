@@ -1,5 +1,3 @@
----
-`md
 # 💰 Financial Ledger API – Double-Entry Bookkeeping System
 
 A robust backend REST API that implements double-entry bookkeeping principles for a mock banking system.
@@ -39,7 +37,7 @@ The ledger acts as the single source of truth, and account balances are always c
 bash
 git clone https://github.com/Swetha-svvv/financial-ledger-api.git
 cd financial-ledger-api
-`
+
 
 ### 2️⃣ Environment Variables
 
